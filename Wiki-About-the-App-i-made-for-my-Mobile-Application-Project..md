@@ -9,7 +9,7 @@ The content updates daily based on the headline in Ireland.
 2.  Second Tab/Page consists of the title of the page which is "News in UK"
 Bellow the page i used a card styled theme to include all my information which includes the title of the story and a bit of content bellow it. I also spaced out these cards to make it look more professional.
 The content updates daily based on the news in the UK.
-![](https://imgur.com/a/HW18s1C)
+![](https://imgur.com/gallery/o93bLw8)
 3.  Third Tab/Page consists of the title of the page which is "News in USA"
 Bellow the page i used a card styled theme to include all my information which includes the title of the story and a bit of content bellow it. I also spaced out these cards to make it look more professional.
 The content updates daily based on the top stories in the us.
@@ -18,3 +18,5 @@ The content updates daily based on the top stories in the us.
 Bellow the page i used a card styled theme to include all my information which includes the title of the story and a bit of content bellow it. I also spaced out these cards to make it look more professional.
 The content updates daily because i used an api which pulls all the latest stories from the wallstreet journal.
 ![](https://imgur.com/Q2w2dmE)
+
+Images can be found at:
